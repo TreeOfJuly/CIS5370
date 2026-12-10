@@ -12,6 +12,8 @@ Included incidents analysed: **24**
 | Scheduling / registration | 2 | 8% |
 | Telephony / paging | 1 | 4% |
 | (no service derivable from the prose) | 4 | 17% |
+| -- of which: infrastructure named, no specific clinical service | 13 | 54% |
+| -- named at least one specific clinical service | 7 | 29% |
 
 ## 2. Service x operational effect
 
@@ -34,7 +36,7 @@ Included incidents analysed: **24**
 
 ## 4. Recovery trajectory
 
-A recovery date was stated for **0 of 24** incidents (0%).
+A recovery date was stated for **5 of 24** incidents (21%).
 
 | Incident | Year | Services | Effect | Recovery date stated | Evidence |
 |---|---|---|---|---|---|
@@ -45,15 +47,15 @@ A recovery date was stated for **0 of 24** incidents (0%).
 | 2020 rank 6 | 2020 | Network / email / servers | Degraded access only | not stated |  |
 | 2020 rank 8 | 2020 | EHR / EMR, Imaging / PACS, Network / email / servers | not reported | not stated |  |
 | 2021 rank 1 | 2021 | Network / email / servers | Degraded access only | not stated |  |
-| 2021 rank 2 | 2021 | Network / email / servers | unclassifiable from prose | not stated |  |
+| 2021 rank 2 | 2021 | Network / email / servers | unclassifiable from prose | 2021-11-08 | Nov 8, 2021 |
 | 2021 rank 3 | 2021 | Network / email / servers | Degraded access only | not stated |  |
 | 2021 rank 5 | 2021 | Network / email / servers | unclassifiable from prose | not stated |  |
-| 2021 rank 6 | 2021 | Network / email / servers | unclassifiable from prose | not stated |  |
-| 2021 rank 8 | 2021 | Network / email / servers | Degraded access only | not stated |  |
-| 2022 rank 1 | 2022 | EHR / EMR, Network / email / servers | Degraded access only | not stated |  |
+| 2021 rank 6 | 2021 | Network / email / servers | unclassifiable from prose | 2021-11-18 | Nov 18, 2021 |
+| 2021 rank 8 | 2021 | Network / email / servers | Degraded access only | 2021-03-01 | Mar 1, 2021 |
+| 2022 rank 1 | 2022 | EHR / EMR, Network / email / servers | Degraded access only | 2022-08-15 | Aug. 15, 2022 |
 | 2022 rank 10 | 2022 | Network / email / servers | not reported | not stated |  |
 | 2022 rank 13 | 2022 | EHR / EMR, Network / email / servers, Telephony / paging | Degraded access only | not stated |  |
-| 2022 rank 2 | 2022 | EHR / EMR, Network / email / servers, Scheduling / registration | not reported | not stated |  |
+| 2022 rank 2 | 2022 | EHR / EMR, Network / email / servers, Scheduling / registration | not reported | 2022-10-28 | Oct. 28, 2022 |
 | 2022 rank 3 | 2022 | - | Cancellation / closure | not stated |  |
 | 2022 rank 9 | 2022 | Network / email / servers | not reported | not stated |  |
 | 2023 rank 11 | 2023 | Network / email / servers | not reported | not stated |  |
