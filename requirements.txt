@@ -1,0 +1,6 @@
+# The pipeline is deliberately standard-library only. No install step is
+# required to reproduce the 24-incident selection or any of the analysis.
+#
+# openpyxl is optional, and only lets the scripts read .xlsx coding sheets
+# directly. Export a sheet to .csv and nothing needs installing at all.
+openpyxl>=3.1 ; python_version >= "3.9"

@@ -1,0 +1,44 @@
+{
+  "tool": "select_incidents.py",
+  "tool_version": "1.0.0",
+  "generated_utc": "2026-12-06T03:42:39+00:00",
+  "python": "3.13.18",
+  "input": {
+    "path": "/home/claude/inspect/repo/CIS5370-main/incidents.csv",
+    "sha256": "fd1d6eec47fac2fa8fd4baee87e98d56c5ae1e84987cf0d0f62a848004858dd3",
+    "bytes": 4826071,
+    "rows": 4070
+  },
+  "columns_used": {
+    "uuid": "uuid",
+    "date": "incident-date",
+    "sector": "sector",
+    "victim": "victim"
+  },
+  "sector_mode": "contains",
+  "sector_match_counts": {
+    "exact": 1050,
+    "contains": 1050
+  },
+  "target_years": [
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "per_year_target": 6,
+  "dropped": {
+    "missing_uuid": 0,
+    "duplicate_uuid": 0,
+    "unparseable_date": 0,
+    "healthcare_other_years": 380
+  },
+  "eligible_pool_total": 670,
+  "eligible_pool_per_year": {
+    "2020": 124,
+    "2021": 187,
+    "2022": 136,
+    "2023": 223
+  },
+  "output": "/home/claude/cis5370/run/candidates_to_review.csv"
+}

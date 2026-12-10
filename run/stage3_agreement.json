@@ -1,0 +1,22 @@
+{
+  "coders": [
+    "Ernesto",
+    "Julio"
+  ],
+  "n": 3,
+  "services_mean_jaccard": 0.5,
+  "effect": {
+    "kappa": -0.125,
+    "po": 0.0,
+    "pe": 0.1111111111111111,
+    "note": ""
+  },
+  "workaround": {
+    "kappa": 0.0,
+    "po": 0.3333333333333333,
+    "pe": 0.3333333333333333,
+    "note": ""
+  },
+  "recovery_date_gaps_days": [],
+  "unclear": []
+}

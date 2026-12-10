@@ -1,0 +1,7 @@
+Service,Ambulance diversion / transfer,Cancellation / closure,Service reduction,Delays,Degraded access only,not reported,unclassifiable from prose
+Network / email / servers,1,,,1,8,6,4
+EHR / EMR,,,,,2,2,1
+Imaging / PACS,,,,1,,1,
+Scheduling / registration,,,,,1,1,
+Telephony / paging,,,,,1,,
+(none),,1,,,1,2,
