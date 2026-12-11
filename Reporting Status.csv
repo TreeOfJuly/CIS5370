@@ -1,0 +1,6 @@
+Reporting Dimension,Present,,Reported Absent,,Not Reported,,Inaccessible / Unfilled,,Key Reporting-Gap Insight
+,#,%,#,%,#,%,#,%,
+Affected Service,22,91.7%,0,0.0%,1,4.2%,1,4.2%,"5 disclosures cite ""files/systems"" or extortion without naming services; 2 records are not filled (Valley Health, Crozer). Unreported ≠ no service hit."
+Operational Effect,16,66.7%,0,0.0%,7,29.2%,1,4.2%,"7 incidents omit care-delivery impact (often data-theft notices); Ascension's isolated legacy EMR had no active impact, while 2 are not filled."
+Recovery Milestone,14,58.3%,1,4.2%,8,33.3%,1,4.2%,8 omit restoration outcomes; 1 explicitly reports no recovery (Battle Creek closed). Many cite regulatory/OCR notices rather than full IT recovery.
+Workaround,7,29.2%,0,0.0%,16,66.7%,1,4.2%,"Largest gap (62.5% unreported): only 7 report paper/manual workflows or referrals, because most breach notices omit acute clinical continuity details."
