@@ -1,0 +1,35 @@
+Coding Disagreements,,,,,,,,,,
+Incident,Yr / Rank,Field,Orig. Coder,Original Code (condensed),Mapped Label (per Guide),Reviewer,Reviewer Agrees? (Y/N),Reviewer's Alt. Code / Label,Disagreement Type,Resolution
+Personal Touch Home Aides,2020 / r2,Affected Service,Ernesto,EHR system hosted at Crossroads Technologies' PA data center (patient medical records).,EHR/EMR,Julio,Y,,,Agreed: EHR/EMR (third-party hosted EHR at Crossroads Technologies).
+,,Operational Effect,,Records inaccessible several days; staff could not access the EMR.,System Shutdown / Offline,,Y,,,Agreed: System Shutdown / Offline (EHR records inaccessible for several days).
+,,Workaround,,Emergency procedures; pen-and-paper documentation while EHR unavailable.,Pen-and-Paper Charting,,Y,,,Agreed: Pen-and-Paper Charting (confirmed in HIPAA Journal report: staff used pen and paper during EHR outage).
+,,Recovery Milestone,,"Data recovered, EMR access restored; exact date and method (backup vs ransom) not specified.",Technical Restoration,,Y,,,Agreed: Technical Restoration (encrypted data recovered and EMR access restored; exact date/method not reported).
+Sky Lakes Medical Center,2020 / r4,Affected Service,Ernesto,"Hospital-wide IT: EMR (Epic), clinical applications, PACS imaging.",EHR/EMR; Imaging/PACS; General IT,Julio,Y,,,Agreed: General IT / Network; EHR / EMR; Imaging / Radiology (PACS).
+,,Operational Effect,,Complete shutdown of electronic systems; clinical and administrative tech unavailable.,System Shutdown / Offline,,N,System Shutdown/Offline; Appointment/Surgery Cancellations; Delayed Lab/Imaging,Definition,"Agreed: System Shutdown/Offline; Appointment/Surgery Cancellations; Delayed Lab/Imaging
+-- Revised Coding Guide to require tagging all distinct operational effects (23-day EHR outage, delayed imaging, delayed/reduced outpatient care)"
+,,Workaround,,Switched to paper-based documentation to maintain care.,Pen-and-Paper Charting,,Y,,,Agreed: Pen-and-Paper Charting (hospital-wide transition to paper documentation).
+,,Recovery Milestone,,Network rebuild; AD/domain controllers back Nov 4-5 2020; phased restoration.,Technical Restoration (phased),,N,Technical Restoration; Continuing Limitations,Definition,Agreed: Technical Restoration; Continuing Limitations - Updated Coding Rulde 5 to pair Technical Restoration with Continuing Limitations.
+Altona Clinic,2021 / r8,Affected Service,Ernesto,Computer network + electronic storage of patient records; clinical visit records.,General IT/Network; EHR/EMR,Julio,Y,,,Agreed: General IT / Network; EHR / EMR (clinic network and electronic patient record storage).
+,,Operational Effect,,Lost access to clinic info/records; Feb 25 2021 visit records lost.,System Shutdown/Offline; Permanent Data Loss,,N,System Shutdown/Offline; Facility / Practice Closure,Evidence,Agreed: System Shutdown/Offline; Facility / Practice Closure -- Official Altona Clinic release confirms computer shutdown and physical clinic closure in February-March; permanent data deletion was confirmed.
+,,Workaround,,Patients with Feb 25 appts told to call and rebook.,Appointment Rescheduling,,Y,,,Agreed: Appointment Rescheduling (patients instructed to call and rebook disrupted appointments).
+,,Recovery Milestone,,IT specialists re-established network; clinic reopened Mar 3 2021.,Technical Restoration; Resumed Operations,,Y,,,"Agreed: Technical Restoration; Resumed Clinical Operations (IT cleared computers as safe and clinic reopened Mar 3, 2021)."
+Ascension St. Vincent's Coastal Cardiology,2022 / r1,Affected Service,Julio,Legacy EMR at Coastal Cardiology encrypted; PII compromised.,EHR/EMR (legacy),Ernesto,Y,,,Agreed: EHR/EMR (legacy)
+,,Operational Effect,,reported absent -- legacy network not used for current clinical ops; active system/patient care unaffected.,reported absent,,Y,,,Agreed: reported absent
+,,Workaround,,not reported,not reported,,Y,,,Agreed: not reported
+,,Recovery Milestone,,Legacy network secured immediately on discovery Aug 15 2022; containment + breach notice to patients.,Ongoing Investigation / Notification,,N,Permanent Data Loss / No Recovery,Definition,Agreed: Ongoing Investigation/Notification + Permanent Data Loss
+SERV Behavioral Health System,2022 / r10,Affected Service,Julio,not reported -- Hive allegedly encrypted files; no specific services named; PII affected.,not reported,Ernesto,N,General IT / Network,Definition,Agreed: General IT/Network
+,,Operational Effect,,not reported,not reported,,Y,,,Agreed: Not reported
+,,Workaround,,not reported,not reported,,Y,,,Agreed: Not reported
+,,Recovery Milestone,,Individuals notified; containment/security steps as of Sept 2022.,Ongoing Investigation / Notification,,N,not reported,Evidence,Agreed: Ongoing Investigation/Notification
+Hampton-Newport News CSB,2023 / r9,Affected Service,Julio,not reported -- ransomware ~Sept 26 2023; unauthorized network file access.,not reported,Ernesto,N,General IT / Network,Definition,Agreed: General IT/Network
+,,Operational Effect,,not reported,not reported,,Y,,,Agreed: not reported
+,,Workaround,,not reported,not reported,,Y,,,Agreed: not reported
+,,Recovery Milestone,,Cybersecurity experts engaged; public/regulatory breach notifications early 2024.,Ongoing Investigation / Notification,,N,not reported,Evidence,Agreed: Ongoing Investigation/Notification
+,,,,,,,,,,
+SUMMARY,,,,,,,,,,
+Total field comparisons,,24,,,,,,,,
+Agreements (H = Y),,16,,,,,,,,
+Disagreements (H = N),,8,,,,,,,,
+- of type Evidence,,3,,,,,,,,
+  - of type Definition (-> guide revision),,5,,,,,,,,
+Agreement rate,,66.70%,,,,,,,,
